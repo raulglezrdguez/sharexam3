@@ -1,0 +1,440 @@
+{
+  "metadata": {
+    "description": "Comunidade profissional para partilhar exames"
+  },
+  "header": {
+    "exam": "Exames",
+    "patient": "Pacientes",
+    "stat": "Estatísticas",
+    "auth": "Autenticação",
+    "closeSession": "Terminar sessão",
+    "profile": "Perfil",
+    "language": "Idioma"
+  },
+  "login": {
+    "title": "Iniciar sessão",
+    "emailPlaceholder": "E-mail",
+    "passwordPlaceholder": "Palavra-passe",
+    "emailLoginButton": "Iniciar sessão com e-mail",
+    "orLoginWith": "Ou continuar com",
+    "googleLoginButton": "Continuar com o Google",
+    "error": "Erro ao iniciar sessão",
+    "accountExistsError": "Já existe uma conta com este e-mail",
+    "popupBlockedError": "O pop-up foi bloqueado pelo navegador",
+    "googleLoginError": "Erro ao iniciar sessão com o Google",
+    "noAccountText": "Não tem uma conta?",
+    "registerLinkText": "Registar",
+    "invalidCredentials": "E-mail ou palavra-passe inválidos",
+    "authErrors": {
+      "unauthorizedDomain": "Domínio não autorizado no Firebase ({host}). Adicione-o em Autenticação → Definições → Domínios autorizados.",
+      "operationNotAllowed": "O fornecedor Google não está ativado no Firebase (Autenticação → Método de início de sessão).",
+      "invalidApiKey": "A chave de API do Firebase é inválida para este projeto.",
+      "configurationNotFound": "Configuração do projeto Firebase não encontrada."
+    }
+  },
+  "register": {
+    "passwordDontMatch": "As palavras-passe não coincidem",
+    "accountExistsError": "Já existe uma conta com este e-mail",
+    "passwordTooWeek": "A palavra-passe é demasiado fraca",
+    "registrationError": "Erro no registo",
+    "title": "Registar utilizador",
+    "confirmPasswordPlaceholder": "Confirmar palavra-passe",
+    "createAccount": "Criar conta"
+  },
+  "profile": {
+    "userPrefix": "Utilizador: {name}",
+    "defaultDescription": "Configure os seus valores predefinidos do OpenRouter para os exames.",
+    "activeKeyNotice": "Chave ativa registada: {hint}",
+    "themeLabel": "Tema",
+    "themeLight": "Claro",
+    "themeDark": "Escuro",
+    "themeSystem": "Sistema",
+    "signOutConfirmMessage": "Tem a certeza de que pretende terminar a sessão? Os tokens guardados neste dispositivo serão removidos.",
+    "fields": {
+      "apiKeyLabel": "Chave de API do OpenRouter",
+      "apiKeyKeepHint": "(deixe em branco para manter a atual)",
+      "labelLabel": "Etiqueta",
+      "defaultModelLabel": "Modelo predefinido (se o nó não especificar nenhum)",
+      "modelsListLabel": "Modelos predefinidos por ordem de contingência (um por linha ou separados por vírgula)",
+      "temperatureLabel": "Temperatura predefinida",
+      "activeLabel": "Configuração ativa"
+    },
+    "toast": {
+      "saveSuccess": "Configuração do OpenRouter guardada",
+      "saveError": "Erro ao guardar a configuração",
+      "deleteSuccess": "Configuração eliminada",
+      "deleteError": "Erro ao eliminar a configuração"
+    }
+  },
+  "exams": {
+    "title": "Lista de exames",
+    "emptyExams": "Não existem exames disponíveis",
+    "newExam": "Criar exame",
+    "hideDetails": "Ocultar detalhes",
+    "showDetails": "Mostrar detalhes",
+    "skipConfirmLabel": "Não perguntar antes de eliminar",
+    "testExecution": {
+      "title": "Modo de teste de fluxo",
+      "closeAria": "Fechar painel de execução e parar teste",
+      "closeTitle": "Parar e voltar à paleta",
+      "statusLabel": "Estado:",
+      "restart": "Reiniciar",
+      "currentNode": "Nó atual: {label} ({id})",
+      "submitContinue": "Submeter e continuar",
+      "answerPlaceholder": "Escreva uma resposta de teste...",
+      "contextTitle": "Contexto:",
+      "contextPlaceholder": "Contexto de teste...",
+      "completedMessage": "Execução de teste concluída. Pode rever as respostas ou reiniciar.",
+      "runningMessage": "Acompanhe o percurso na tela. Clique em qualquer nó para inspecionar as suas propriedades à direita.",
+      "answersTitle": "Respostas e resultados do teste:",
+      "status": {
+        "idle": "Inativo",
+        "running": "Em execução",
+        "waiting_input": "A aguardar resposta",
+        "completed": "Concluído",
+        "error": "Erro"
+      },
+      "patientForm": {
+        "title": "Paciente de teste (contexto patient.*)",
+        "identifierLabel": "Identificador",
+        "identifierPlaceholder": "ID...",
+        "sexLabel": "Sexo",
+        "sexUnspecified": "Não especificado",
+        "nameLabel": "Nome",
+        "namePlaceholder": "Nome...",
+        "birthDateLabel": "Data de nascimento",
+        "birthDatePlaceholder": "dd-mm-aaaa",
+        "allergiesLabel": "Alergias (separadas por vírgula)",
+        "allergiesPlaceholder": "Penicilina, Pólen...",
+        "medicationsLabel": "Medicação (separada por vírgula)",
+        "medicationsPlaceholder": "Ibuprofeno...",
+        "medicalHistoryLabel": "Histórico clínico",
+        "medicalHistoryPlaceholder": "Antecedentes...",
+        "restartHint": "Prima Reiniciar para recomeçar com estes dados.",
+        "defaultPatientName": "Paciente de teste"
+      }
+    },
+    "createExam": {
+      "title": "Título",
+      "subtitle": "Subtítulo",
+      "description": "Descrição",
+      "instructions": "Instruções",
+      "year": "Ano",
+      "public": "Tornar exame público",
+      "publicMsg": "Desmarcado = exame privado (visível apenas para o autor)",
+      "note": "Nota",
+      "noteMsg": "As perguntas e expressões podem ser adicionadas após criar o exame. Este formulário cria a estrutura básica do exame.",
+      "validTitle": "O título é obrigatório",
+      "validSubtitle": "O subtítulo é obrigatório",
+      "validInstructions": "As instruções são obrigatórias",
+      "validDescription": "A descrição é obrigatória",
+      "validYear": "É necessário um ano válido"
+    },
+    "editExam": {
+      "title": "Editar exame",
+      "diagram": {
+        "title": "Diagrama",
+        "run": "Executar",
+        "saveSuccess": "Diagrama guardado!",
+        "loadError": "Erro ao carregar o diagrama",
+        "initError": "Erro ao iniciar o diagrama",
+        "saveError": "Falha ao guardar o diagrama",
+        "saveErrorToast": "Falha ao guardar o diagrama"
+      },
+      "properties": {
+        "common": {
+          "nodeIdLabel": "ID do nó:",
+          "nodeIdPlaceholder": "nodeId...",
+          "labelLabel": "Etiqueta:",
+          "labelPlaceholder": "etiqueta...",
+          "saveAriaLabel": "Guardar propriedades do nó",
+          "removeOptionAria": "Remover opção",
+          "addOptionAria": "Adicionar opção"
+        },
+        "fallback": "Propriedades do nó",
+        "input": { "title": "Nó de entrada" },
+        "output": {
+          "title": "Nó de saída",
+          "resultLabel": "Resultado:",
+          "resultPlaceholder": "resultado..."
+        },
+        "http": {
+          "title": "Nó HTTP",
+          "endpointLabel": "Endpoint:",
+          "endpointPlaceholder": "endpoint...",
+          "methodLabel": "Método:",
+          "responseTypeLabel": "Tipo de resposta:"
+        },
+        "openRouter": {
+          "title": "Nó OpenRouter",
+          "promptLabel": "Prompt:",
+          "promptPlaceholder": "Utilize {{node_id}} para interpolar respostas...",
+          "modelLabel": "Modelo (vazio = usar predefinição do perfil):",
+          "modelDefaultOption": "Predefinição do perfil",
+          "modelCustomOption": "Personalizado...",
+          "modelPlaceholder": "ex.: google/gemini-2.5-flash",
+          "temperatureLabel": "Temperatura"
+        },
+        "question": {
+          "title": "Nó de pergunta",
+          "questionLabel": "Pergunta:",
+          "questionPlaceholder": "pergunta...",
+          "questionTypeLabel": "Tipo de pergunta:",
+          "optionsTitle": "Opções",
+          "optionIdPlaceholder": "id...",
+          "optionValuePlaceholder": "valor..."
+        },
+        "edge": {
+          "title": "Ligação",
+          "conditionLabel": "Condição:",
+          "conditionPlaceholder": "condição...",
+          "invalidCondition": "Expressão de condição inválida!",
+          "saveSuccess": "Ligação atualizada!"
+        },
+        "nodeStatus": {
+          "runningAria": "Nó em execução",
+          "executedAria": "Nó executado",
+          "errorAria": "Erro no nó"
+        }
+      },
+      "formPanel": {
+        "saveError": "Erro ao guardar o exame",
+        "saveSuccess": "Exame \"{title}\" guardado!"
+      },
+      "deleteDialog": {
+        "title": "Eliminar exame",
+        "descriptionPrefix": "Pretende eliminar ",
+        "descriptionSuffix": "? Esta ação não pode ser anulada. Só pode ser eliminado se não tiver estatísticas associadas.",
+        "skipConfirm": "Não voltar a perguntar"
+      }
+    }
+  },
+  "patients": {
+    "title": "Pacientes",
+    "searchPlaceholder": "Pesquisar por nome ou ID...",
+    "newPatient": "Novo paciente",
+    "list": {
+      "empty": "Não existem pacientes registados.",
+      "newPatientCta": "Novo paciente",
+      "editAria": "Editar paciente {name}",
+      "deleteAria": "Eliminar paciente {name}",
+      "sexFemale": "Feminino",
+      "sexMale": "Masculino"
+    },
+    "hub": {
+      "notFound": "Paciente não encontrado",
+      "backToList": "Voltar à lista de pacientes",
+      "birthDatePrefix": "Nascimento:",
+      "sexFemale": "Feminino",
+      "sexMale": "Masculino",
+      "allergiesLabel": "Alergias:",
+      "openCta": "Abrir →",
+      "actions": {
+        "edit": {
+          "title": "Editar dados do paciente",
+          "description": "Alterar identificação, dados pessoais, contacto, histórico clínico, alergias ou medicação.",
+          "badge": "Dados clínicos"
+        },
+        "exams": {
+          "title": "Exames aplicados",
+          "description": "Ver o histórico de exames realizados ao paciente e os respetivos resultados ou estatísticas.",
+          "badge": "Histórico"
+        },
+        "takeExam": {
+          "title": "Aplicar um exame",
+          "description": "Selecionar um exame disponível e executar o fluxo para este paciente.",
+          "badge": "Execução"
+        }
+      }
+    },
+    "examsPage": {
+      "notFound": "Paciente não encontrado",
+      "backToHub": "Voltar ao painel do paciente",
+      "applyNewExam": "Aplicar novo exame",
+      "titleTemplate": "Exames aplicados · {name}"
+    },
+    "examsHistory": {
+      "empty": "Este paciente ainda não tem exames aplicados.",
+      "fallbackExamTitle": "Exame",
+      "appliedBy": "Aplicado por: {name}",
+      "location": "Localização: {address}",
+      "resultLabel": "Resultado",
+      "deleteAria": "Eliminar estatística de {title}",
+      "fallbackExamForDelete": "exame",
+      "deleteConfirm": "Pretende eliminar este registo de exame? Esta ação não pode ser anulada.",
+      "deleteConfirmWithTitle": "Pretende eliminar este registo de exame ({title})? Esta ação não pode ser anulada.",
+      "deleteSuccess": "Registo de exame eliminado.",
+      "deleteError": "Não foi possível eliminar o registo.",
+      "deleteErrorFallback": "Erro ao eliminar o registo.",
+      "resultTextLabel": "Texto do resultado",
+      "resultValueLabel": "Valor do resultado",
+      "answersTitle": "Respostas registadas ({count})",
+      "dateLocale": "pt-PT"
+    },
+    "form": {
+      "fields": {
+        "identifier": "Identificador",
+        "name": "Nome",
+        "birthDate": "Data de nascimento",
+        "sex": "Sexo",
+        "phone": "Telefone",
+        "email": "E-mail",
+        "address": "Morada",
+        "emergencyContact": "Contacto de emergência",
+        "medicalHistory": "Histórico clínico",
+        "allergies": "Alergias (separadas por vírgula)",
+        "medications": "Medicação atual (separada por vírgula)"
+      },
+      "sexOptions": {
+        "select": "Selecionar...",
+        "female": "Feminino",
+        "male": "Masculino"
+      },
+      "placeholders": {
+        "allergies": "Penicilina, Pólen...",
+        "medications": "Ibuprofeno 400mg..."
+      },
+      "submitCreate": "Criar paciente",
+      "submitEdit": "Guardar alterações",
+      "saveError": "Erro ao guardar o paciente",
+      "createSuccess": "Paciente \"{name}\" criado.",
+      "createSuccessTitle": "Paciente criado",
+      "updateSuccess": "Paciente \"{name}\" atualizado.",
+      "updateSuccessTitle": "Paciente atualizado"
+    },
+    "editPage": {
+      "title": "Editar paciente",
+      "notFound": "Paciente não encontrado"
+    },
+    "takeExamPage": {
+      "notFound": "Paciente não encontrado",
+      "backToHub": "Voltar ao painel do paciente",
+      "titleTemplate": "Aplicar exame a {name}"
+    },
+    "takeExamRunner": {
+      "defaultResult": "Exame concluído",
+      "savingStatError": "Erro ao guardar a estatística",
+      "openRouterError": "Erro ao executar o nó OpenRouter",
+      "openRouterNodeError": "Erro no nó {id}: {message}. A continuar com \"\".",
+      "diagramLoadError": "Não foi possível carregar o diagrama do exame",
+      "noNodesError": "O exame não tem nós configurados.",
+      "examAppliedSuccess": "Exame aplicado e estatística guardada.",
+      "selectExamLabel": "Selecionar exame a aplicar",
+      "startExam": "Iniciar exame",
+      "startingExam": "A iniciar...",
+      "centerLabel": "Centro de aplicação (opcional)",
+      "noCenterAssigned": "Sem centro atribuído",
+      "questionHeader": "Pergunta · {id}",
+      "nextButton": "Seguinte",
+      "savingStat": "A guardar estatística...",
+      "examCompleted": "Exame concluído",
+      "applyAgain": "Aplicar novamente",
+      "viewAppliedExams": "Ver exames aplicados",
+      "executingOpenRouterHeader": "OpenRouter · {id}",
+      "executingOpenRouterMessage": "A consultar o modelo ({label}) e a continuar o fluxo..."
+    }
+  },
+  "geoCenterSelector": {
+    "provinceLabel": "Distrito / Província",
+    "municipalityLabel": "Município",
+    "centerLabel": "Centro",
+    "loadingProvinces": "A carregar distritos...",
+    "loadingMunicipalities": "A carregar municípios...",
+    "loadingCenters": "A carregar centros...",
+    "allProvinces": "Todos os distritos",
+    "allMunicipalities": "Todos os municípios",
+    "allCenters": "Todos os centros",
+    "chooseProvinceFirst": "Escolha primeiro um distrito",
+    "chooseMunicipalityFirst": "Escolha primeiro um município",
+    "errorLoadingProvinces": "Erro ao carregar distritos",
+    "errorLoadingMunicipalities": "Erro ao carregar municípios",
+    "errorLoadingCenters": "Erro ao carregar centros"
+  },
+  "statsPage": {
+    "title": "Estatísticas",
+    "subtitle": "Consulte, filtre e exporte os resultados dos exames aplicados.",
+    "csvSummary": "Resumo CSV ({count})",
+    "csvDetailed": "CSV Detalhado por resposta",
+    "kpis": {
+      "totalLabel": "Avaliações apresentadas",
+      "totalHint": "De acordo com os filtros ativos",
+      "distinctExamsLabel": "Exames distintos",
+      "distinctExamsHint": "Instrumentos aplicados",
+      "topResultLabel": "Resultado mais frequente",
+      "topResultCount": "{count} registos",
+      "topResultNoData": "Sem dados",
+      "latestLabel": "Última aplicação",
+      "latestHint": "Data de conclusão"
+    },
+    "filters": {
+      "title": "Filtros de pesquisa",
+      "clear": "Limpar filtros",
+      "examLabel": "Exame",
+      "examAll": "Todos os exames",
+      "resultValueLabel": "Valor exato do resultado",
+      "resultValuePlaceholder": "ex.: Alto, 15...",
+      "dateFromLabel": "A partir de",
+      "dateUntilLabel": "Até",
+      "addressLabel": "Morada / Gabinete",
+      "addressPlaceholder": "ex.: Gabinete 2...",
+      "searchPlaceholder": "Filtrar texto em resultados, perguntas ou respostas...",
+      "apply": "Aplicar filtros",
+      "applying": "A filtrar..."
+    },
+    "countByAnswer": {
+      "questionLabel": "Contar por pergunta (exata)",
+      "questionPlaceholder": "Escreva ou selecione o texto da pergunta...",
+      "answerLabel": "Resposta exata",
+      "answerPlaceholder": "ex.: Sim, 10...",
+      "button": "Contar correspondências",
+      "buttonLoading": "A contar...",
+      "matches": "Correspondências: {count}",
+      "validationError": "Introduza a pergunta e a resposta para contar."
+    },
+    "empty": "Não foram encontradas estatísticas com os filtros selecionados.",
+    "errors": {
+      "filter": "Erro ao filtrar estatísticas",
+      "reload": "Erro ao recarregar dados",
+      "count": "Erro ao contar respostas",
+      "deleteCouldNot": "Não foi possível eliminar a estatística.",
+      "deleteFallback": "Erro ao eliminar a estatística."
+    },
+    "toasts": {
+      "deleteSuccess": "Estatística eliminada."
+    },
+    "deleteConfirm": "Pretende eliminar esta estatística? Esta ação não pode ser anulada.",
+    "deleteConfirmWithTitle": "Pretende eliminar esta estatística ({title})? Esta ação não pode ser anulada.",
+    "card": {
+      "fallbackExamTitle": "Exame",
+      "evaluator": "Avaliador: {name}",
+      "patient": "Paciente: {name}",
+      "patientWithId": "Paciente: {name} ({identifier})",
+      "center": "Centro: {name} ({id})",
+      "location": "Localização: {address}",
+      "answersCount": "{count} respostas",
+      "resultLabel": "Resultado",
+      "deleteAria": "Eliminar estatística {id}"
+    },
+    "detail": {
+      "resultTextLabel": "Texto do resultado",
+      "resultValueLabel": "Valor do resultado",
+      "centerAssigned": "Centro atribuído",
+      "centerId": "ID: {id}",
+      "centerName": "Nome",
+      "centerAddress": "Morada",
+      "centerProvinceMunicipality": "Distrito / Município",
+      "centerTypeConsecutive": "Tipo / Sequencial",
+      "answersTitle": "Respostas registadas ({count})"
+    },
+    "dateLocale": "pt-PT"
+  },
+  "loading": "A carregar...",
+  "save": "Guardar",
+  "saving": "A guardar...",
+  "cancel": "Cancelar",
+  "delete": "Eliminar",
+  "deleting": "A eliminar...",
+  "confirmDelete": "Confirmar eliminação",
+  "yes": "Sim",
+  "no": "Não"
+}

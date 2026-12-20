@@ -11,6 +11,7 @@ import {
 } from "react-native";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { useTranslation } from "react-i18next";
+import { useColorScheme } from "nativewind";
 import { z } from "zod";
 import type { AuthStackParamList } from "../../navigation/types";
 import { AuthServiceError, registerWithEmail } from "../../auth/authService";
@@ -30,6 +31,8 @@ const registerSchema = z
 
 export default function RegisterScreen({ navigation }: Props) {
   const { t } = useTranslation();
+  const { colorScheme } = useColorScheme();
+  const isDark = colorScheme === "dark";
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -97,7 +100,7 @@ export default function RegisterScreen({ navigation }: Props) {
 
   return (
     <KeyboardAvoidingView
-      className="flex-1 bg-white dark:bg-slate-950"
+      className="flex-1 bg-white dark:bg-emerald-950"
       behavior={Platform.OS === "ios" ? "padding" : undefined}
     >
       <ScrollView
@@ -105,7 +108,7 @@ export default function RegisterScreen({ navigation }: Props) {
         className="px-6 py-8"
         keyboardShouldPersistTaps="handled"
       >
-        <Text className="text-2xl font-bold text-slate-900 dark:text-slate-100 mb-6">
+        <Text className="text-2xl font-bold text-emerald-950 dark:text-emerald-50 mb-6">
           {t("register.title")}
         </Text>
 
@@ -126,8 +129,8 @@ export default function RegisterScreen({ navigation }: Props) {
             autoCapitalize="none"
             autoCorrect={false}
             editable={!submitting}
-            className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-4 py-3 text-slate-900 dark:text-slate-100"
-            placeholderTextColor="#94a3b8"
+            className="rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-900/40 px-4 py-3 text-emerald-950 dark:text-emerald-50"
+            placeholderTextColor={isDark ? "#6ee7b7" : "#6b7280"}
           />
 
           <TextInput
@@ -136,8 +139,8 @@ export default function RegisterScreen({ navigation }: Props) {
             placeholder={t("login.passwordPlaceholder")}
             secureTextEntry
             editable={!submitting}
-            className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-4 py-3 text-slate-900 dark:text-slate-100"
-            placeholderTextColor="#94a3b8"
+            className="rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-900/40 px-4 py-3 text-emerald-950 dark:text-emerald-50"
+            placeholderTextColor={isDark ? "#6ee7b7" : "#6b7280"}
           />
 
           <TextInput
@@ -146,15 +149,15 @@ export default function RegisterScreen({ navigation }: Props) {
             placeholder={t("register.confirmPasswordPlaceholder")}
             secureTextEntry
             editable={!submitting}
-            className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-4 py-3 text-slate-900 dark:text-slate-100"
-            placeholderTextColor="#94a3b8"
+            className="rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-900/40 px-4 py-3 text-emerald-950 dark:text-emerald-50"
+            placeholderTextColor={isDark ? "#6ee7b7" : "#6b7280"}
           />
 
           <TouchableOpacity
             onPress={handleRegister}
             disabled={submitting}
             activeOpacity={0.8}
-            className="mt-1 rounded-xl bg-sky-600 py-3.5 items-center justify-center disabled:opacity-60"
+            className="mt-1 rounded-xl bg-emerald-600 py-3.5 items-center justify-center disabled:opacity-60"
           >
             {submitting ? (
               <ActivityIndicator color="#ffffff" />
@@ -171,7 +174,7 @@ export default function RegisterScreen({ navigation }: Props) {
             onPress={() => navigation.navigate("Login")}
             disabled={submitting}
           >
-            <Text className="text-sm font-semibold text-sky-600 dark:text-sky-400">
+            <Text className="text-sm font-semibold text-emerald-700 dark:text-emerald-300">
               {t("login.title")}
             </Text>
           </TouchableOpacity>

@@ -11,6 +11,7 @@ import {
 } from "react-native";
 import type { NativeStackScreenProps } from "@react-navigation/native-stack";
 import { useTranslation } from "react-i18next";
+import { useColorScheme } from "nativewind";
 import { z } from "zod";
 import type { AuthStackParamList } from "../../navigation/types";
 import {
@@ -29,6 +30,8 @@ const loginSchema = z.object({
 
 export default function LoginScreen({ navigation }: Props) {
   const { t } = useTranslation();
+  const { colorScheme } = useColorScheme();
+  const isDark = colorScheme === "dark";
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -93,7 +96,7 @@ export default function LoginScreen({ navigation }: Props) {
 
   return (
     <KeyboardAvoidingView
-      className="flex-1 bg-white dark:bg-slate-950"
+      className="flex-1 bg-white dark:bg-emerald-950"
       behavior={Platform.OS === "ios" ? "padding" : undefined}
     >
       <ScrollView
@@ -101,7 +104,7 @@ export default function LoginScreen({ navigation }: Props) {
         className="px-6 py-8"
         keyboardShouldPersistTaps="handled"
       >
-        <Text className="text-2xl font-bold text-slate-900 dark:text-slate-100 mb-6">
+        <Text className="text-2xl font-bold text-emerald-950 dark:text-emerald-50 mb-6">
           {t("login.title")}
         </Text>
 
@@ -122,8 +125,8 @@ export default function LoginScreen({ navigation }: Props) {
             autoCapitalize="none"
             autoCorrect={false}
             editable={!isBusy}
-            className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-4 py-3 text-slate-900 dark:text-slate-100"
-            placeholderTextColor="#94a3b8"
+            className="rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-900/40 px-4 py-3 text-emerald-950 dark:text-emerald-50"
+            placeholderTextColor={isDark ? "#6ee7b7" : "#6b7280"}
           />
 
           <TextInput
@@ -132,15 +135,15 @@ export default function LoginScreen({ navigation }: Props) {
             placeholder={t("login.passwordPlaceholder")}
             secureTextEntry
             editable={!isBusy}
-            className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-900 px-4 py-3 text-slate-900 dark:text-slate-100"
-            placeholderTextColor="#94a3b8"
+            className="rounded-xl border border-emerald-200 dark:border-emerald-800 bg-emerald-50/50 dark:bg-emerald-900/40 px-4 py-3 text-emerald-950 dark:text-emerald-50"
+            placeholderTextColor={isDark ? "#6ee7b7" : "#6b7280"}
           />
 
           <TouchableOpacity
             onPress={handleEmailLogin}
             disabled={isBusy}
             activeOpacity={0.8}
-            className="mt-1 rounded-xl bg-sky-600 py-3.5 items-center justify-center disabled:opacity-60"
+            className="mt-1 rounded-xl bg-emerald-600 py-3.5 items-center justify-center disabled:opacity-60"
           >
             {submitting === "email" ? (
               <ActivityIndicator color="#ffffff" />
@@ -153,37 +156,37 @@ export default function LoginScreen({ navigation }: Props) {
         </View>
 
         <View className="my-6 flex-row items-center gap-3">
-          <View className="flex-1 h-px bg-slate-200 dark:bg-slate-800" />
-          <Text className="text-xs text-slate-500 dark:text-slate-400">
+          <View className="flex-1 h-px bg-emerald-200 dark:bg-emerald-800" />
+          <Text className="text-xs text-emerald-700 dark:text-emerald-300">
             {t("login.orLoginWith")}
           </Text>
-          <View className="flex-1 h-px bg-slate-200 dark:bg-slate-800" />
+          <View className="flex-1 h-px bg-emerald-200 dark:bg-emerald-800" />
         </View>
 
         <TouchableOpacity
           onPress={handleGoogleLogin}
           disabled={isBusy}
           activeOpacity={0.8}
-          className="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 py-3.5 items-center justify-center disabled:opacity-60"
+          className="rounded-xl border border-emerald-300 dark:border-emerald-700 bg-white dark:bg-emerald-900/40 py-3.5 items-center justify-center disabled:opacity-60"
         >
           {submitting === "google" ? (
-            <ActivityIndicator />
+            <ActivityIndicator color={isDark ? "#34d399" : "#059669"} />
           ) : (
-            <Text className="font-semibold text-slate-900 dark:text-slate-100">
+            <Text className="font-semibold text-emerald-950 dark:text-emerald-50">
               {t("login.googleLoginButton")}
             </Text>
           )}
         </TouchableOpacity>
 
         <View className="mt-6 flex-row justify-center items-center gap-1.5">
-          <Text className="text-sm text-slate-600 dark:text-slate-400">
+          <Text className="text-sm text-emerald-800/80 dark:text-emerald-200/80">
             {t("login.noAccountText")}
           </Text>
           <TouchableOpacity
             onPress={() => navigation.navigate("Register")}
             disabled={isBusy}
           >
-            <Text className="text-sm font-semibold text-sky-600 dark:text-sky-400">
+            <Text className="text-sm font-semibold text-emerald-700 dark:text-emerald-300">
               {t("login.registerLinkText")}
             </Text>
           </TouchableOpacity>

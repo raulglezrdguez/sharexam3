@@ -27,10 +27,10 @@ export const RootNavigator = () => {
     ...(isDark ? DarkTheme : DefaultTheme),
     colors: {
       ...(isDark ? DarkTheme.colors : DefaultTheme.colors),
-      background: isDark ? "#0f172a" : "#ffffff",
-      card: isDark ? "#1e293b" : "#f8fafc",
-      text: isDark ? "#f8fafc" : "#0f172a",
-      border: isDark ? "#334155" : "#e2e8f0",
+      background: isDark ? "#052e16" : "#ffffff",
+      card: isDark ? "#064e3b" : "#ecfdf5",
+      text: isDark ? "#ecfdf5" : "#064e3b",
+      border: isDark ? "#065f46" : "#a7f3d0",
     },
   };
 
@@ -43,8 +43,11 @@ export const RootNavigator = () => {
         backgroundColor={navigationTheme.colors.card}
       />
       {isBooting ? (
-        <View className="flex-1 items-center justify-center bg-white dark:bg-slate-950">
-          <ActivityIndicator size="large" />
+        <View className="flex-1 items-center justify-center bg-white dark:bg-emerald-950">
+          <ActivityIndicator
+            size="large"
+            color={isDark ? "#34d399" : "#059669"}
+          />
         </View>
       ) : isAuthenticated ? (
         <AppStack />

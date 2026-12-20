@@ -34,15 +34,15 @@ export const SignOutButton = () => {
       disabled={signingOut}
       activeOpacity={0.75}
       accessibilityLabel={t("header.closeSession")}
-      className="p-1.5 rounded-full bg-slate-200 dark:bg-slate-800 ml-1"
+      className="p-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950 border border-emerald-200/70 dark:border-emerald-800/70 ml-1"
     >
       {signingOut ? (
         <ActivityIndicator
           size="small"
-          color={isDark ? "#f8fafc" : "#0f172a"}
+          color={isDark ? "#a7f3d0" : "#065f46"}
         />
       ) : (
-        <LogOut size={17} color={isDark ? "#ef4444" : "#dc2626"} />
+        <LogOut size={17} color={isDark ? "#6ee7b7" : "#047857"} />
       )}
     </TouchableOpacity>
   );

@@ -8,8 +8,16 @@ import es from "./locales/es.json";
 import it from "./locales/it.json";
 import fr from "./locales/fr.json";
 import de from "./locales/de.json";
+import pt from "./locales/pt.json";
 
-export const SUPPORTED_LANGUAGES = ["es", "en", "it", "fr", "de"] as const;
+export const SUPPORTED_LANGUAGES = [
+  "es",
+  "en",
+  "it",
+  "fr",
+  "de",
+  "pt",
+] as const;
 export type SupportedLanguage = (typeof SUPPORTED_LANGUAGES)[number];
 
 export const LANGUAGE_LABELS: Record<
@@ -21,6 +29,7 @@ export const LANGUAGE_LABELS: Record<
   it: { native: "Italiano", flag: "🇮🇹" },
   fr: { native: "Français", flag: "🇫🇷" },
   de: { native: "Deutsch", flag: "🇩🇪" },
+  pt: { native: "Português", flag: "🇵🇹" },
 };
 
 export function isSupportedLanguage(
@@ -61,6 +70,7 @@ export const resources = {
   it: { translation: it },
   fr: { translation: fr },
   de: { translation: de },
+  pt: { translation: pt },
 } as const;
 
 if (!i18n.isInitialized) {
