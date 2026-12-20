@@ -1,0 +1,434 @@
+{
+  "metadata": {
+    "description": "Professionelle Community zum Austausch von Prüfungen"
+  },
+  "header": {
+    "exam": "Untersuchungen",
+    "patient": "Patienten",
+    "stat": "Statistiken",
+    "auth": "Authentifizierung",
+    "closeSession": "Abmelden",
+    "profile": "Profil"
+  },
+  "login": {
+    "title": "Anmelden",
+    "emailPlaceholder": "E-Mail",
+    "passwordPlaceholder": "Passwort",
+    "emailLoginButton": "Mit E-Mail anmelden",
+    "orLoginWith": "Oder weiter mit",
+    "googleLoginButton": "Weiter mit Google",
+    "error": "Fehler bei der Anmeldung",
+    "accountExistsError": "Ein Konto mit dieser E-Mail existiert bereits",
+    "popupBlockedError": "Das Popup wurde vom Browser blockiert",
+    "googleLoginError": "Fehler bei der Anmeldung mit Google",
+    "noAccountText": "Noch kein Konto?",
+    "registerLinkText": "Registrieren",
+    "invalidCredentials": "Ungültige E-Mail oder ungültiges Passwort",
+    "authErrors": {
+      "unauthorizedDomain": "Nicht autorisierte Domain in Firebase ({host}). Füge sie unter Authentication → Settings → Authorized domains hinzu.",
+      "operationNotAllowed": "Der Google-Anbieter ist in Firebase nicht aktiviert (Authentication → Sign-in method).",
+      "invalidApiKey": "Der Firebase-API-Schlüssel ist für dieses Projekt ungültig.",
+      "configurationNotFound": "Firebase-Projektkonfiguration nicht gefunden."
+    }
+  },
+  "register": {
+    "passwordDontMatch": "Die Passwörter stimmen nicht überein",
+    "accountExistsError": "Ein Konto existiert bereits mit dieser E-Mail",
+    "passwordTooWeek": "Das Passwort ist zu schwach",
+    "registrationError": "Registrierungsfehler",
+    "title": "Benutzer registrieren",
+    "confirmPasswordPlaceholder": "Passwort bestätigen",
+    "createAccount": "Konto erstellen"
+  },
+  "profile": {
+    "userPrefix": "Benutzer: {name}",
+    "defaultDescription": "Konfiguriere deine Standard-OpenRouter-Werte für die Prüfungen.",
+    "activeKeyNotice": "Aktiver Schlüssel registriert: {hint}",
+    "fields": {
+      "apiKeyLabel": "OpenRouter-API-Schlüssel",
+      "apiKeyKeepHint": "(leer lassen, um den aktuellen zu behalten)",
+      "labelLabel": "Bezeichnung",
+      "defaultModelLabel": "Standardmodell (falls der Knoten keines angibt)",
+      "modelsListLabel": "Standardmodelle in Fallback-Reihenfolge (eines pro Zeile oder durch Komma getrennt)",
+      "temperatureLabel": "Standardtemperatur",
+      "activeLabel": "Aktive Konfiguration"
+    },
+    "toast": {
+      "saveSuccess": "OpenRouter-Konfiguration gespeichert",
+      "saveError": "Fehler beim Speichern der Konfiguration",
+      "deleteSuccess": "Konfiguration gelöscht",
+      "deleteError": "Fehler beim Löschen der Konfiguration"
+    }
+  },
+  "exams": {
+    "title": "Prüfungsliste",
+    "emptyExams": "Keine Prüfungen verfügbar",
+    "newExam": "Prüfung erstellen",
+    "hideDetails": "Details ausblenden",
+    "showDetails": "Details anzeigen",
+    "skipConfirmLabel": "Vor dem Löschen nicht fragen",
+    "testExecution": {
+      "title": "Flow-Testmodus",
+      "closeAria": "Ausführungsfenster schließen und Test stoppen",
+      "closeTitle": "Stoppen und zur Palette zurückkehren",
+      "statusLabel": "Status:",
+      "restart": "Neu starten",
+      "currentNode": "Aktueller Knoten: {label} ({id})",
+      "submitContinue": "Senden und fortfahren",
+      "answerPlaceholder": "Testantwort eingeben...",
+      "contextTitle": "Kontext:",
+      "contextPlaceholder": "Testkontext...",
+      "completedMessage": "Testausführung beendet. Du kannst die Antworten überprüfen oder neu starten.",
+      "runningMessage": "Beobachte den Durchlauf auf der Leinwand. Klicke auf einen Knoten, um seine Eigenschaften rechts zu inspizieren.",
+      "answersTitle": "Testantworten und -ausgaben:",
+      "status": {
+        "idle": "Inaktiv",
+        "running": "Läuft",
+        "waiting_input": "Warte auf Eingabe",
+        "completed": "Abgeschlossen",
+        "error": "Fehler"
+      },
+      "patientForm": {
+        "title": "Testpatient (patient.*-Kontext)",
+        "identifierLabel": "Kennung",
+        "identifierPlaceholder": "ID...",
+        "sexLabel": "Geschlecht",
+        "sexUnspecified": "Nicht angegeben",
+        "nameLabel": "Name",
+        "namePlaceholder": "Name...",
+        "birthDateLabel": "Geburtsdatum",
+        "birthDatePlaceholder": "TT-MM-JJJJ",
+        "allergiesLabel": "Allergien (kommagetrennt)",
+        "allergiesPlaceholder": "Penicillin, Pollen...",
+        "medicationsLabel": "Medikamente (kommagetrennt)",
+        "medicationsPlaceholder": "Ibuprofen...",
+        "medicalHistoryLabel": "Krankengeschichte",
+        "medicalHistoryPlaceholder": "Vorgeschichte...",
+        "restartHint": "Drücke Restart, um mit diesen Daten neu zu starten.",
+        "defaultPatientName": "Testpatient"
+      }
+    },
+    "createExam": {
+      "title": "Titel",
+      "subtitle": "Untertitel",
+      "description": "Beschreibung",
+      "instructions": "Anweisungen",
+      "year": "Jahr",
+      "public": "Prüfung öffentlich machen",
+      "publicMsg": "Nicht angekreuzt = private Prüfung (nur für den Autor sichtbar)",
+      "note": "Hinweis",
+      "noteMsg": "Fragen und Ausdrücke können nach dem Erstellen der Prüfung hinzugefügt werden. Dieses Formular erstellt die grundlegende Prüfungsstruktur.",
+      "validTitle": "Titel ist erforderlich",
+      "validSubtitle": "Untertitel ist erforderlich",
+      "validInstructions": "Anweisungen sind erforderlich",
+      "validDescription": "Beschreibung ist erforderlich",
+      "validYear": "Korrektes Jahr ist erforderlich"
+    },
+    "editExam": {
+      "title": "Prüfung bearbeiten",
+      "diagram": {
+        "title": "Diagramm",
+        "run": "Ausführen",
+        "saveSuccess": "Diagramm gespeichert!",
+        "loadError": "Fehler beim Laden des Diagramms",
+        "initError": "Fehler beim Initialisieren des Diagramms",
+        "saveError": "Fehler beim Speichern des Diagramms",
+        "saveErrorToast": "Fehler beim Speichern des Diagramms"
+      },
+      "properties": {
+        "common": {
+          "nodeIdLabel": "Knoten-ID:",
+          "nodeIdPlaceholder": "nodeId...",
+          "labelLabel": "Bezeichnung:",
+          "labelPlaceholder": "Bezeichnung...",
+          "saveAriaLabel": "Knoteneigenschaften speichern",
+          "removeOptionAria": "Option entfernen",
+          "addOptionAria": "Option hinzufügen"
+        },
+        "fallback": "Knoteneigenschaften",
+        "input": { "title": "Eingabeknoten" },
+        "output": {
+          "title": "Ausgabeknoten",
+          "resultLabel": "Ergebnis:",
+          "resultPlaceholder": "Ergebnis..."
+        },
+        "http": {
+          "title": "HTTP-Knoten",
+          "endpointLabel": "Endpunkt:",
+          "endpointPlaceholder": "endpoint...",
+          "methodLabel": "Methode:",
+          "responseTypeLabel": "Antworttyp:"
+        },
+        "openRouter": {
+          "title": "OpenRouter-Knoten",
+          "promptLabel": "Prompt:",
+          "promptPlaceholder": "Verwende {{node_id}} zur Interpolation von Antworten...",
+          "modelLabel": "Modell (leer = Profilstandard verwenden):",
+          "modelDefaultOption": "Profilstandard",
+          "modelCustomOption": "Benutzerdefiniert...",
+          "modelPlaceholder": "z. B. google/gemini-2.5-flash",
+          "temperatureLabel": "Temperatur"
+        },
+        "question": {
+          "title": "Frageknoten",
+          "questionLabel": "Frage:",
+          "questionPlaceholder": "Frage...",
+          "questionTypeLabel": "Fragetyp:",
+          "optionsTitle": "Optionen",
+          "optionIdPlaceholder": "id...",
+          "optionValuePlaceholder": "Wert..."
+        },
+        "edge": {
+          "title": "Kante",
+          "conditionLabel": "Bedingung:",
+          "conditionPlaceholder": "Bedingung...",
+          "invalidCondition": "Ungültiger Bedingungsausdruck!",
+          "saveSuccess": "Kante aktualisiert!"
+        },
+        "nodeStatus": {
+          "runningAria": "Knoten wird ausgeführt",
+          "executedAria": "Knoten ausgeführt",
+          "errorAria": "Knotenfehler"
+        }
+      },
+      "formPanel": {
+        "saveError": "Fehler beim Speichern der Prüfung",
+        "saveSuccess": "Prüfung \"{title}\" gespeichert!"
+      },
+      "deleteDialog": {
+        "title": "Prüfung löschen",
+        "descriptionPrefix": "Möchtest du ",
+        "descriptionSuffix": " löschen? Diese Aktion kann nicht rückgängig gemacht werden. Sie kann nur gelöscht werden, wenn keine zugehörigen Statistiken vorhanden sind.",
+        "skipConfirm": "Nicht mehr fragen"
+      }
+    }
+  },
+  "patients": {
+    "title": "Patienten",
+    "searchPlaceholder": "Nach Name oder ID suchen...",
+    "newPatient": "Neuer Patient",
+    "list": {
+      "empty": "Keine Patienten registriert.",
+      "newPatientCta": "Neuer Patient",
+      "editAria": "Patient {name} bearbeiten",
+      "deleteAria": "Patient {name} löschen",
+      "sexFemale": "Weiblich",
+      "sexMale": "Männlich"
+    },
+    "hub": {
+      "notFound": "Patient nicht gefunden",
+      "backToList": "Zurück zur Patientenliste",
+      "birthDatePrefix": "Geburt:",
+      "sexFemale": "Weiblich",
+      "sexMale": "Männlich",
+      "allergiesLabel": "Allergien:",
+      "openCta": "Öffnen →",
+      "actions": {
+        "edit": {
+          "title": "Patientendaten bearbeiten",
+          "description": "Identifikation, persönliche Daten, Kontakt, Krankengeschichte, Allergien oder Medikamente ändern.",
+          "badge": "Klinische Daten"
+        },
+        "exams": {
+          "title": "Angewandte Untersuchungen",
+          "description": "Verlauf der am Patienten durchgeführten Untersuchungen und deren Ergebnisse oder Statistiken anzeigen.",
+          "badge": "Verlauf"
+        },
+        "takeExam": {
+          "title": "Untersuchung anwenden",
+          "description": "Eine verfügbare Untersuchung auswählen und den Flow für diesen Patienten ausführen.",
+          "badge": "Ausführung"
+        }
+      }
+    },
+    "examsPage": {
+      "notFound": "Patient nicht gefunden",
+      "backToHub": "Zurück zum Patientenbereich",
+      "applyNewExam": "Neue Untersuchung anwenden",
+      "titleTemplate": "Angewandte Untersuchungen · {name}"
+    },
+    "examsHistory": {
+      "empty": "Dieser Patient hat noch keine angewandten Untersuchungen.",
+      "fallbackExamTitle": "Untersuchung",
+      "appliedBy": "Angewandt von: {name}",
+      "location": "Standort: {address}",
+      "resultLabel": "Ergebnis",
+      "deleteAria": "Statistik für {title} löschen",
+      "fallbackExamForDelete": "Untersuchung",
+      "deleteConfirm": "Möchtest du diesen Untersuchungseintrag löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+      "deleteConfirmWithTitle": "Möchtest du diesen Untersuchungseintrag ({title}) löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+      "deleteSuccess": "Untersuchungseintrag gelöscht.",
+      "deleteError": "Der Eintrag konnte nicht gelöscht werden.",
+      "deleteErrorFallback": "Fehler beim Löschen des Eintrags.",
+      "resultTextLabel": "Ergebnistext",
+      "resultValueLabel": "Ergebniswert",
+      "answersTitle": "Erfasste Antworten ({count})",
+      "dateLocale": "de-DE"
+    },
+    "form": {
+      "fields": {
+        "identifier": "Kennung",
+        "name": "Name",
+        "birthDate": "Geburtsdatum",
+        "sex": "Geschlecht",
+        "phone": "Telefon",
+        "email": "E-Mail",
+        "address": "Adresse",
+        "emergencyContact": "Notfallkontakt",
+        "medicalHistory": "Krankengeschichte",
+        "allergies": "Allergien (kommagetrennt)",
+        "medications": "Aktuelle Medikation (kommagetrennt)"
+      },
+      "sexOptions": {
+        "select": "Auswählen...",
+        "female": "Weiblich",
+        "male": "Männlich"
+      },
+      "placeholders": {
+        "allergies": "Penicillin, Pollen...",
+        "medications": "Ibuprofen 400 mg..."
+      },
+      "submitCreate": "Patient erstellen",
+      "submitEdit": "Änderungen speichern",
+      "saveError": "Fehler beim Speichern des Patienten",
+      "createSuccess": "Patient \"{name}\" erstellt.",
+      "createSuccessTitle": "Patient erstellt",
+      "updateSuccess": "Patient \"{name}\" aktualisiert.",
+      "updateSuccessTitle": "Patient aktualisiert"
+    },
+    "editPage": {
+      "title": "Patient bearbeiten",
+      "notFound": "Patient nicht gefunden"
+    },
+    "takeExamPage": {
+      "notFound": "Patient nicht gefunden",
+      "backToHub": "Zurück zum Patientenbereich",
+      "titleTemplate": "Untersuchung auf {name} anwenden"
+    },
+    "takeExamRunner": {
+      "defaultResult": "Untersuchung abgeschlossen",
+      "savingStatError": "Fehler beim Speichern der Statistik",
+      "openRouterError": "Fehler beim Ausführen des OpenRouter-Knotens",
+      "openRouterNodeError": "Fehler in Knoten {id}: {message}. Wird mit \"\" fortgesetzt.",
+      "diagramLoadError": "Das Diagramm der Untersuchung konnte nicht geladen werden",
+      "noNodesError": "Die Untersuchung hat keine konfigurierten Knoten.",
+      "examAppliedSuccess": "Untersuchung angewandt und Statistik gespeichert.",
+      "selectExamLabel": "Auszuwendende Untersuchung auswählen",
+      "startExam": "Untersuchung starten",
+      "startingExam": "Wird gestartet...",
+      "centerLabel": "Anwendungszentrum (optional)",
+      "noCenterAssigned": "Kein Zentrum zugewiesen",
+      "questionHeader": "Frage · {id}",
+      "nextButton": "Weiter",
+      "savingStat": "Statistik wird gespeichert...",
+      "examCompleted": "Untersuchung abgeschlossen",
+      "applyAgain": "Erneut anwenden",
+      "viewAppliedExams": "Angewandte Untersuchungen anzeigen",
+      "executingOpenRouterHeader": "OpenRouter · {id}",
+      "executingOpenRouterMessage": "Modell ({label}) wird abgefragt und der Ablauf wird fortgesetzt..."
+    }
+  },
+  "geoCenterSelector": {
+    "provinceLabel": "Provinz",
+    "municipalityLabel": "Gemeinde",
+    "centerLabel": "Zentrum",
+    "loadingProvinces": "Provinzen werden geladen...",
+    "loadingMunicipalities": "Gemeinden werden geladen...",
+    "loadingCenters": "Zentren werden geladen...",
+    "allProvinces": "Alle Provinzen",
+    "allMunicipalities": "Alle Gemeinden",
+    "allCenters": "Alle Zentren",
+    "chooseProvinceFirst": "Zuerst eine Provinz auswählen",
+    "chooseMunicipalityFirst": "Zuerst eine Gemeinde auswählen",
+    "errorLoadingProvinces": "Fehler beim Laden der Provinzen",
+    "errorLoadingMunicipalities": "Fehler beim Laden der Gemeinden",
+    "errorLoadingCenters": "Fehler beim Laden der Zentren"
+  },
+  "statsPage": {
+    "title": "Statistiken",
+    "subtitle": "Ergebnisse der angewandten Untersuchungen durchsuchen, filtern und exportieren.",
+    "csvSummary": "CSV Zusammenfassung ({count})",
+    "csvDetailed": "CSV Detailliert pro Antwort",
+    "kpis": {
+      "totalLabel": "Angezeigte Bewertungen",
+      "totalHint": "Gemäß aktiven Filtern",
+      "distinctExamsLabel": "Verschiedene Untersuchungen",
+      "distinctExamsHint": "Angewandte Instrumente",
+      "topResultLabel": "Häufigstes Ergebnis",
+      "topResultCount": "{count} Einträge",
+      "topResultNoData": "Keine Daten",
+      "latestLabel": "Letzte Anwendung",
+      "latestHint": "Abschlussdatum"
+    },
+    "filters": {
+      "title": "Suchfilter",
+      "clear": "Filter zurücksetzen",
+      "examLabel": "Untersuchung",
+      "examAll": "Alle Untersuchungen",
+      "resultValueLabel": "Exakter Ergebniswert",
+      "resultValuePlaceholder": "z. B. Hoch, 15...",
+      "dateFromLabel": "Von Datum",
+      "dateUntilLabel": "Bis Datum",
+      "addressLabel": "Adresse / Praxis",
+      "addressPlaceholder": "z. B. Praxis 2...",
+      "searchPlaceholder": "Text in Ergebnissen, Fragen oder Antworten filtern...",
+      "apply": "Filter anwenden",
+      "applying": "Wird gefiltert..."
+    },
+    "countByAnswer": {
+      "questionLabel": "Zählung nach Frage (exakt)",
+      "questionPlaceholder": "Fragentext eingeben oder auswählen...",
+      "answerLabel": "Exakte Antwort",
+      "answerPlaceholder": "z. B. Ja, 10...",
+      "button": "Übereinstimmungen zählen",
+      "buttonLoading": "Wird gezählt...",
+      "matches": "Übereinstimmungen: {count}",
+      "validationError": "Frage und Antwort zum Zählen angeben."
+    },
+    "empty": "Keine Statistiken mit den ausgewählten Filtern gefunden.",
+    "errors": {
+      "filter": "Fehler beim Filtern der Statistiken",
+      "reload": "Fehler beim Neuladen der Daten",
+      "count": "Fehler beim Zählen der Antworten",
+      "deleteCouldNot": "Die Statistik konnte nicht gelöscht werden.",
+      "deleteFallback": "Fehler beim Löschen der Statistik."
+    },
+    "toasts": {
+      "deleteSuccess": "Statistik gelöscht."
+    },
+    "deleteConfirm": "Möchtest du diese Statistik löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+    "deleteConfirmWithTitle": "Möchtest du diese Statistik ({title}) löschen? Diese Aktion kann nicht rückgängig gemacht werden.",
+    "card": {
+      "fallbackExamTitle": "Untersuchung",
+      "evaluator": "Bewerter: {name}",
+      "patient": "Patient: {name}",
+      "patientWithId": "Patient: {name} ({identifier})",
+      "center": "Zentrum: {name} ({id})",
+      "location": "Standort: {address}",
+      "answersCount": "{count} Antworten",
+      "resultLabel": "Ergebnis",
+      "deleteAria": "Statistik {id} löschen"
+    },
+    "detail": {
+      "resultTextLabel": "Ergebnistext",
+      "resultValueLabel": "Ergebniswert",
+      "centerAssigned": "Zugewiesenes Zentrum",
+      "centerId": "ID: {id}",
+      "centerName": "Name",
+      "centerAddress": "Adresse",
+      "centerProvinceMunicipality": "Provinz / Gemeinde",
+      "centerTypeConsecutive": "Typ / Fortlaufend",
+      "answersTitle": "Erfasste Antworten ({count})"
+    },
+    "dateLocale": "de-DE"
+  },
+  "loading": "Wird geladen...",
+  "save": "Speichern",
+  "saving": "Speichern...",
+  "cancel": "Abbrechen",
+  "delete": "Löschen",
+  "deleting": "Löschen...",
+  "confirmDelete": "Löschung bestätigen",
+  "yes": "Ja",
+  "no": "Nein"
+}

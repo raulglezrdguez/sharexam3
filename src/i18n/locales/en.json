@@ -1,0 +1,434 @@
+{
+  "metadata": {
+    "description": "Professional community for sharing exams"
+  },
+  "header": {
+    "exam": "Exams",
+    "patient": "Patients",
+    "stat": "Statistics",
+    "auth": "Authentication",
+    "closeSession": "Sign out",
+    "profile": "Profile"
+  },
+  "login": {
+    "title": "Sign in",
+    "emailPlaceholder": "Email",
+    "passwordPlaceholder": "Password",
+    "emailLoginButton": "Sign in with email",
+    "orLoginWith": "Or continue with",
+    "googleLoginButton": "Continue with Google",
+    "error": "Error signing in",
+    "accountExistsError": "An account already exists with this email",
+    "popupBlockedError": "The popup was blocked by the browser",
+    "googleLoginError": "Error signing in with Google",
+    "noAccountText": "Don't have an account?",
+    "registerLinkText": "Register",
+    "invalidCredentials": "Invalid email or password",
+    "authErrors": {
+      "unauthorizedDomain": "Unauthorized domain in Firebase ({host}). Add it in Authentication → Settings → Authorized domains.",
+      "operationNotAllowed": "Google provider is not enabled in Firebase (Authentication → Sign-in method).",
+      "invalidApiKey": "The Firebase API key is invalid for this project.",
+      "configurationNotFound": "Firebase project configuration not found."
+    }
+  },
+  "register": {
+    "passwordDontMatch": "Passwords do not match",
+    "accountExistsError": "An account already exists with this email",
+    "passwordTooWeek": "Password is too weak",
+    "registrationError": "Registration error",
+    "title": "Register user",
+    "confirmPasswordPlaceholder": "Confirm password",
+    "createAccount": "Create account"
+  },
+  "profile": {
+    "userPrefix": "User: {name}",
+    "defaultDescription": "Configure your default OpenRouter values for the exams.",
+    "activeKeyNotice": "Active key registered: {hint}",
+    "fields": {
+      "apiKeyLabel": "OpenRouter API Key",
+      "apiKeyKeepHint": "(leave empty to keep current)",
+      "labelLabel": "Label",
+      "defaultModelLabel": "Default model (if the node doesn't specify one)",
+      "modelsListLabel": "Default models in fallback order (one per line or comma-separated)",
+      "temperatureLabel": "Default temperature",
+      "activeLabel": "Active configuration"
+    },
+    "toast": {
+      "saveSuccess": "OpenRouter configuration saved",
+      "saveError": "Error saving configuration",
+      "deleteSuccess": "Configuration deleted",
+      "deleteError": "Error deleting configuration"
+    }
+  },
+  "exams": {
+    "title": "List of exams",
+    "emptyExams": "No exams available",
+    "newExam": "Create exam",
+    "hideDetails": "Hide details",
+    "showDetails": "Show details",
+    "skipConfirmLabel": "Don't ask before deleting",
+    "testExecution": {
+      "title": "Flow test mode",
+      "closeAria": "Close execution panel and stop test",
+      "closeTitle": "Stop and return to palette",
+      "statusLabel": "Status:",
+      "restart": "Restart",
+      "currentNode": "Current node: {label} ({id})",
+      "submitContinue": "Submit and continue",
+      "answerPlaceholder": "Type a test answer...",
+      "contextTitle": "Context:",
+      "contextPlaceholder": "Test context...",
+      "completedMessage": "Test execution finished. You can review the answers or restart.",
+      "runningMessage": "Watch the traversal on the canvas. Click any node to inspect its properties on the right.",
+      "answersTitle": "Test answers and outputs:",
+      "status": {
+        "idle": "Idle",
+        "running": "Running",
+        "waiting_input": "Waiting for input",
+        "completed": "Completed",
+        "error": "Error"
+      },
+      "patientForm": {
+        "title": "Test patient (patient.* context)",
+        "identifierLabel": "Identifier",
+        "identifierPlaceholder": "ID...",
+        "sexLabel": "Sex",
+        "sexUnspecified": "Unspecified",
+        "nameLabel": "Name",
+        "namePlaceholder": "Name...",
+        "birthDateLabel": "Birth date",
+        "birthDatePlaceholder": "dd-mm-yyyy",
+        "allergiesLabel": "Allergies (comma-separated)",
+        "allergiesPlaceholder": "Penicillin, Pollen...",
+        "medicationsLabel": "Medications (comma-separated)",
+        "medicationsPlaceholder": "Ibuprofen...",
+        "medicalHistoryLabel": "Medical history",
+        "medicalHistoryPlaceholder": "Background...",
+        "restartHint": "Press Restart to restart with this data.",
+        "defaultPatientName": "Test patient"
+      }
+    },
+    "createExam": {
+      "title": "Title",
+      "subtitle": "Subtitle",
+      "description": "Description",
+      "instructions": "Instructions",
+      "year": "Year",
+      "public": "Make exam public",
+      "publicMsg": "Unchecked = private exam (only visible to author)",
+      "note": "Note",
+      "noteMsg": "Questions and expressions can be added after creating the exam. This form creates the basic exam structure.",
+      "validTitle": "Title is required",
+      "validSubtitle": "Subtitle is required",
+      "validInstructions": "Instructions is required",
+      "validDescription": "Description is required",
+      "validYear": "Correct year is required"
+    },
+    "editExam": {
+      "title": "Edit examen",
+      "diagram": {
+        "title": "Diagram",
+        "run": "Run",
+        "saveSuccess": "Diagram saved!",
+        "loadError": "Error loading diagram",
+        "initError": "Error initializing diagram",
+        "saveError": "Failed to save diagram",
+        "saveErrorToast": "Failed to save diagram"
+      },
+      "properties": {
+        "common": {
+          "nodeIdLabel": "Node Id:",
+          "nodeIdPlaceholder": "nodeId...",
+          "labelLabel": "Label:",
+          "labelPlaceholder": "label...",
+          "saveAriaLabel": "Save node properties",
+          "removeOptionAria": "Remove option",
+          "addOptionAria": "Add option"
+        },
+        "fallback": "Node Properties",
+        "input": { "title": "Input Node" },
+        "output": {
+          "title": "Output Node",
+          "resultLabel": "Result:",
+          "resultPlaceholder": "result..."
+        },
+        "http": {
+          "title": "HTTP Node",
+          "endpointLabel": "Endpoint:",
+          "endpointPlaceholder": "endpoint...",
+          "methodLabel": "Method:",
+          "responseTypeLabel": "Response type:"
+        },
+        "openRouter": {
+          "title": "OpenRouter Node",
+          "promptLabel": "Prompt:",
+          "promptPlaceholder": "Use {{node_id}} to interpolate responses...",
+          "modelLabel": "Model (empty = use profile default):",
+          "modelDefaultOption": "Profile default",
+          "modelCustomOption": "Custom...",
+          "modelPlaceholder": "e.g. google/gemini-2.5-flash",
+          "temperatureLabel": "Temperature"
+        },
+        "question": {
+          "title": "Question Node",
+          "questionLabel": "Question:",
+          "questionPlaceholder": "question...",
+          "questionTypeLabel": "Question type:",
+          "optionsTitle": "Options",
+          "optionIdPlaceholder": "id...",
+          "optionValuePlaceholder": "value..."
+        },
+        "edge": {
+          "title": "Edge",
+          "conditionLabel": "Condition:",
+          "conditionPlaceholder": "condition...",
+          "invalidCondition": "Invalid condition expression!",
+          "saveSuccess": "Edge updated!"
+        },
+        "nodeStatus": {
+          "runningAria": "Node running",
+          "executedAria": "Node executed",
+          "errorAria": "Node error"
+        }
+      },
+      "formPanel": {
+        "saveError": "Error saving exam",
+        "saveSuccess": "Exam \"{title}\" saved!"
+      },
+      "deleteDialog": {
+        "title": "Delete exam",
+        "descriptionPrefix": "Do you want to delete ",
+        "descriptionSuffix": "? This action cannot be undone. It can only be deleted if it has no associated statistics.",
+        "skipConfirm": "Don't ask again"
+      }
+    }
+  },
+  "patients": {
+    "title": "Patients",
+    "searchPlaceholder": "Search by name or ID...",
+    "newPatient": "New patient",
+    "list": {
+      "empty": "No patients registered.",
+      "newPatientCta": "New patient",
+      "editAria": "Edit patient {name}",
+      "deleteAria": "Delete patient {name}",
+      "sexFemale": "Female",
+      "sexMale": "Male"
+    },
+    "hub": {
+      "notFound": "Patient not found",
+      "backToList": "Back to patient list",
+      "birthDatePrefix": "Birth:",
+      "sexFemale": "Female",
+      "sexMale": "Male",
+      "allergiesLabel": "Allergies:",
+      "openCta": "Open →",
+      "actions": {
+        "edit": {
+          "title": "Edit patient data",
+          "description": "Modify identification, personal data, contact, medical history, allergies or medication.",
+          "badge": "Clinical data"
+        },
+        "exams": {
+          "title": "Applied exams",
+          "description": "View the history of exams performed on the patient and their results or statistics.",
+          "badge": "History"
+        },
+        "takeExam": {
+          "title": "Take an exam",
+          "description": "Select an available exam and run the flow for this patient.",
+          "badge": "Execution"
+        }
+      }
+    },
+    "examsPage": {
+      "notFound": "Patient not found",
+      "backToHub": "Back to patient panel",
+      "applyNewExam": "Apply new exam",
+      "titleTemplate": "Applied exams · {name}"
+    },
+    "examsHistory": {
+      "empty": "This patient has no applied exams yet.",
+      "fallbackExamTitle": "Exam",
+      "appliedBy": "Applied by: {name}",
+      "location": "Location: {address}",
+      "resultLabel": "Result",
+      "deleteAria": "Delete statistic for {title}",
+      "fallbackExamForDelete": "exam",
+      "deleteConfirm": "Do you want to delete this exam record? This action cannot be undone.",
+      "deleteConfirmWithTitle": "Do you want to delete this exam record ({title})? This action cannot be undone.",
+      "deleteSuccess": "Exam record deleted.",
+      "deleteError": "Could not delete the record.",
+      "deleteErrorFallback": "Error deleting the record.",
+      "resultTextLabel": "Result text",
+      "resultValueLabel": "Result value",
+      "answersTitle": "Recorded answers ({count})",
+      "dateLocale": "en-US"
+    },
+    "form": {
+      "fields": {
+        "identifier": "Identifier",
+        "name": "Name",
+        "birthDate": "Date of birth",
+        "sex": "Sex",
+        "phone": "Phone",
+        "email": "Email",
+        "address": "Address",
+        "emergencyContact": "Emergency contact",
+        "medicalHistory": "Medical history",
+        "allergies": "Allergies (comma-separated)",
+        "medications": "Current medication (comma-separated)"
+      },
+      "sexOptions": {
+        "select": "Select...",
+        "female": "Female",
+        "male": "Male"
+      },
+      "placeholders": {
+        "allergies": "Penicillin, Pollen...",
+        "medications": "Ibuprofen 400mg..."
+      },
+      "submitCreate": "Create patient",
+      "submitEdit": "Save changes",
+      "saveError": "Error saving patient",
+      "createSuccess": "Patient \"{name}\" created.",
+      "createSuccessTitle": "Patient created",
+      "updateSuccess": "Patient \"{name}\" updated.",
+      "updateSuccessTitle": "Patient updated"
+    },
+    "editPage": {
+      "title": "Edit patient",
+      "notFound": "Patient not found"
+    },
+    "takeExamPage": {
+      "notFound": "Patient not found",
+      "backToHub": "Back to patient panel",
+      "titleTemplate": "Apply exam to {name}"
+    },
+    "takeExamRunner": {
+      "defaultResult": "Exam completed",
+      "savingStatError": "Error saving the statistic",
+      "openRouterError": "Error executing OpenRouter node",
+      "openRouterNodeError": "Error in node {id}: {message}. Continuing with \"\".",
+      "diagramLoadError": "Could not load the exam diagram",
+      "noNodesError": "The exam has no configured nodes.",
+      "examAppliedSuccess": "Exam applied and statistic saved.",
+      "selectExamLabel": "Select exam to apply",
+      "startExam": "Start exam",
+      "startingExam": "Starting...",
+      "centerLabel": "Application center (optional)",
+      "noCenterAssigned": "No center assigned",
+      "questionHeader": "Question · {id}",
+      "nextButton": "Next",
+      "savingStat": "Saving statistic...",
+      "examCompleted": "Exam completed",
+      "applyAgain": "Apply again",
+      "viewAppliedExams": "View applied exams",
+      "executingOpenRouterHeader": "OpenRouter · {id}",
+      "executingOpenRouterMessage": "Querying model ({label}) and continuing the flow..."
+    }
+  },
+  "geoCenterSelector": {
+    "provinceLabel": "Province",
+    "municipalityLabel": "Municipality",
+    "centerLabel": "Center",
+    "loadingProvinces": "Loading provinces...",
+    "loadingMunicipalities": "Loading municipalities...",
+    "loadingCenters": "Loading centers...",
+    "allProvinces": "All provinces",
+    "allMunicipalities": "All municipalities",
+    "allCenters": "All centers",
+    "chooseProvinceFirst": "Choose a province first",
+    "chooseMunicipalityFirst": "Choose a municipality first",
+    "errorLoadingProvinces": "Error loading provinces",
+    "errorLoadingMunicipalities": "Error loading municipalities",
+    "errorLoadingCenters": "Error loading centers"
+  },
+  "statsPage": {
+    "title": "Statistics",
+    "subtitle": "Browse, filter and export the results of applied exams.",
+    "csvSummary": "CSV Summary ({count})",
+    "csvDetailed": "CSV Detailed by answer",
+    "kpis": {
+      "totalLabel": "Evaluations shown",
+      "totalHint": "According to active filters",
+      "distinctExamsLabel": "Distinct exams",
+      "distinctExamsHint": "Instruments applied",
+      "topResultLabel": "Most frequent result",
+      "topResultCount": "{count} records",
+      "topResultNoData": "No data",
+      "latestLabel": "Latest application",
+      "latestHint": "Completion date"
+    },
+    "filters": {
+      "title": "Search filters",
+      "clear": "Clear filters",
+      "examLabel": "Exam",
+      "examAll": "All exams",
+      "resultValueLabel": "Exact result value",
+      "resultValuePlaceholder": "e.g. High, 15...",
+      "dateFromLabel": "From date",
+      "dateUntilLabel": "Until date",
+      "addressLabel": "Address / Office",
+      "addressPlaceholder": "e.g. Office 2...",
+      "searchPlaceholder": "Filter text in results, questions or answers...",
+      "apply": "Apply filters",
+      "applying": "Filtering..."
+    },
+    "countByAnswer": {
+      "questionLabel": "Count by question (exact)",
+      "questionPlaceholder": "Type or select the question text...",
+      "answerLabel": "Exact answer",
+      "answerPlaceholder": "e.g. Yes, 10...",
+      "button": "Count matches",
+      "buttonLoading": "Counting...",
+      "matches": "Matches: {count}",
+      "validationError": "Enter the question and the answer to count."
+    },
+    "empty": "No statistics found with the selected filters.",
+    "errors": {
+      "filter": "Error filtering statistics",
+      "reload": "Error reloading data",
+      "count": "Error counting answers",
+      "deleteCouldNot": "Could not delete the statistic.",
+      "deleteFallback": "Error deleting statistic."
+    },
+    "toasts": {
+      "deleteSuccess": "Statistic deleted."
+    },
+    "deleteConfirm": "Do you want to delete this statistic? This action cannot be undone.",
+    "deleteConfirmWithTitle": "Do you want to delete this statistic ({title})? This action cannot be undone.",
+    "card": {
+      "fallbackExamTitle": "Exam",
+      "evaluator": "Evaluator: {name}",
+      "patient": "Patient: {name}",
+      "patientWithId": "Patient: {name} ({identifier})",
+      "center": "Center: {name} ({id})",
+      "location": "Location: {address}",
+      "answersCount": "{count} answers",
+      "resultLabel": "Result",
+      "deleteAria": "Delete statistic {id}"
+    },
+    "detail": {
+      "resultTextLabel": "Result text",
+      "resultValueLabel": "Result value",
+      "centerAssigned": "Assigned center",
+      "centerId": "ID: {id}",
+      "centerName": "Name",
+      "centerAddress": "Address",
+      "centerProvinceMunicipality": "Province / Municipality",
+      "centerTypeConsecutive": "Type / Consecutive",
+      "answersTitle": "Recorded answers ({count})"
+    },
+    "dateLocale": "en-US"
+  },
+  "loading": "Loading...",
+  "save": "Save",
+  "saving": "Saving...",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "deleting": "Deleting...",
+  "confirmDelete": "Confirm deletion",
+  "yes": "Yes",
+  "no": "No"
+}
