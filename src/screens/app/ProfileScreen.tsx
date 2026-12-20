@@ -50,9 +50,11 @@ export default function ProfileScreen() {
   const [signingOut, setSigningOut] = useState(false);
   const [avatarError, setAvatarError] = useState(false);
 
+  const renderProfileHeaderRight = () => <HeaderControls mode="profile" />;
+
   useEffect(() => {
     navigation.setOptions({
-      headerRight: () => <HeaderControls mode="profile" />,
+      headerRight: renderProfileHeaderRight,
     });
   }, [navigation]);
 
@@ -93,9 +95,7 @@ export default function ProfileScreen() {
         {
           text: t('header.closeSession'),
           style: 'destructive',
-          onPress: () => {
-            void executeSignOut();
-          },
+          onPress: executeSignOut,
         },
       ],
     );
@@ -185,7 +185,7 @@ export default function ProfileScreen() {
           return (
             <TouchableOpacity
               key={lang}
-              onPress={() => void handleLanguageChange(lang)}
+              onPress={() => handleLanguageChange(lang)}
               activeOpacity={0.75}
               className={`flex-row items-center justify-between px-4 py-3.5 ${
                 idx > 0
